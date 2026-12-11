@@ -13,7 +13,7 @@ public class PlayerController : MonoBehaviour
   private void Awake()
   {
     _rigidbody2d = GetComponent<Rigidbody2D>();
-    sr = GetComponent<SpriteRenderer>();
+    sr = GetComponentInChildren<SpriteRenderer>();
   }
 
   private void Update()
@@ -23,7 +23,7 @@ public class PlayerController : MonoBehaviour
     { 
       isJumpPressed = true;
     }
-    Debug.Log("Horizontal Input: " + horizontalInput);
+    Debug.Log("horizontalInput: " + horizontalInput);
     h = Input.GetAxis("Horizontal");
     if (h < 0)
     {
