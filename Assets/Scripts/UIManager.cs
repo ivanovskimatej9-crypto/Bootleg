@@ -8,6 +8,8 @@ public class UIManager : MonoBehaviour
   public TMP_Text LivesText;
   public GameObject winScreen;
   public GameObject loseScreen;
+  public TMP_Text winStatsText;
+  public TMP_Text loseStatsText;
 
 private void Start()
 {
@@ -18,10 +20,17 @@ private void Update()
   UpdateUI();
 }
 private void UpdateUI()
-{
-  ScoreText.text = "Score: " + FindAnyObjectByType<Stats>().Score;
-  TimeText.text = "Time: " + FindAnyObjectByType<Stats>().timeremaining.ToString("F1"); // F1 se koristi za da se prikaze edna decimala
-  LivesText.text = "Lives: " + FindAnyObjectByType<Stats>().Lives;
 
+{
+  GameManager gameManager = GameManager.Instance;
+  ScoreText.text = "Score: " + gameManager.Score;
+  TimeText.text = "Time: " + gameManager.timeremaining.ToString("F1"); // F1 se koristi za da se prikaze edna decimala
+  LivesText.text = "Lives: " + gameManager.Lives;
+
+  string stats = "Score: " + gameManager.Score + "\n" +
+                 "Time: " + gameManager.timeremaining.ToString("F1") + "\n" +
+                 "Lives: " + gameManager.Lives;
+  winStatsText.text = stats;
+  loseStatsText.text = stats;
 }
 }

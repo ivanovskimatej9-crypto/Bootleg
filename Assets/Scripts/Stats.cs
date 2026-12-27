@@ -43,7 +43,7 @@ public void UpdateTimer()
         // Handle game over logic here
     }
 }
-public void ReduceLife()
+public void LoseLife()
     {
         if (isGameOver)
         {

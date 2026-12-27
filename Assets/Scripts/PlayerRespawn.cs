@@ -16,6 +16,6 @@ public class PlayerRespawn : MonoBehaviour
     {
         transform.position = respawnPoint.position;
         rb.linearVelocity = Vector2.zero;
-        FindAnyObjectByType<Stats>().ReduceLife();
+        
     }
 }

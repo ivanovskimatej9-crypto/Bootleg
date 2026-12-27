@@ -9,8 +9,7 @@ public class Collectieles : MonoBehaviour
      
         if (other.gameObject.CompareTag("Player"))
         {
-            FindAnyObjectByType<Stats>().AddScore(ScoreValue);
-            Debug.Log("Collectible collected!");
+            GameManager.Instance.AddScore(ScoreValue);
             Destroy(gameObject); 
         }
 

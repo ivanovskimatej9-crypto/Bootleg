@@ -6,8 +6,8 @@ public class Hazard : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            FindAnyObjectByType<Stats>().ReduceLife();
-            FindAnyObjectByType<PlayerRespawn>().Respawn();
+            GameManager.Instance.LoseLife();
+            other.gameObject.GetComponent<PlayerRespawn>().Respawn();
         }
     }
 
