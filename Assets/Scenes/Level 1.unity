@@ -1173,7 +1173,6 @@ GameObject:
   - component: {fileID: 482973635}
   - component: {fileID: 482973636}
   - component: {fileID: 482973639}
-  - component: {fileID: 482973638}
   - component: {fileID: 482973637}
   m_Layer: 0
   m_Name: Player
@@ -1252,23 +1251,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRespawn
   respawnPoint: {fileID: 1121306311}
---- !u!114 &482973638
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 482973630}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6f3ce43a72497aa4bac024e6afcb607b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Stats
-  Score: 0
-  timeremaining: 60
-  Lives: 3
-  isGameOver: 0
-  targetScore: 100
 --- !u!70 &482973639
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
